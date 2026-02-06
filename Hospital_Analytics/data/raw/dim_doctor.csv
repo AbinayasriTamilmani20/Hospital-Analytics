@@ -1,0 +1,201 @@
+doctor_id,doctor_name,department,branch
+D0001,Michael Richards,Oncology,Branch_2
+D0002,Sarah Perez,Cardiology,Branch_1
+D0003,Cheryl Camacho,Pediatrics,Branch_3
+D0004,Erin Hunt,Emergency,Branch_5
+D0005,Austin Mccarty,Pediatrics,Branch_5
+D0006,Karen Singh,Pediatrics,Branch_1
+D0007,Tina Garcia,Orthopedics,Branch_5
+D0008,Heidi Grant,Orthopedics,Branch_5
+D0009,Tyler Warner,Pediatrics,Branch_3
+D0010,Christina Williams,Orthopedics,Branch_5
+D0011,Pamela Harris MD,Pediatrics,Branch_2
+D0012,Calvin Williams,Oncology,Branch_5
+D0013,Mitchell Sullivan,General Medicine,Branch_1
+D0014,Stephanie Hart,Orthopedics,Branch_2
+D0015,Sherry Wright,Emergency,Branch_1
+D0016,Brad Hall,Cardiology,Branch_2
+D0017,David Jensen MD,Orthopedics,Branch_2
+D0018,Richard Hammond,Orthopedics,Branch_1
+D0019,Marc Russo,Emergency,Branch_5
+D0020,Julia Chambers,Cardiology,Branch_2
+D0021,Claudia Diaz,Emergency,Branch_4
+D0022,Jennifer Thomas,Emergency,Branch_3
+D0023,Jennifer Mitchell,General Medicine,Branch_1
+D0024,Jermaine Mooney,Emergency,Branch_4
+D0025,Mark Ramos,Orthopedics,Branch_4
+D0026,Christopher Wilson,Pediatrics,Branch_5
+D0027,Dana Graham,General Medicine,Branch_5
+D0028,Melinda Elliott,General Medicine,Branch_3
+D0029,Amber Taylor,Cardiology,Branch_1
+D0030,David Valencia,General Medicine,Branch_5
+D0031,Chris Brown,Emergency,Branch_2
+D0032,Ashley Daniels,Emergency,Branch_4
+D0033,Elizabeth Cook,Orthopedics,Branch_1
+D0034,Mr. Bryan May MD,Emergency,Branch_2
+D0035,Mary Woodard,Emergency,Branch_5
+D0036,Amy Simmons,Orthopedics,Branch_3
+D0037,Ruth Myers,Cardiology,Branch_5
+D0038,Justin Thomas,Oncology,Branch_4
+D0039,Julie Hall,Orthopedics,Branch_4
+D0040,Jeremy Green,Cardiology,Branch_4
+D0041,Donald Mason,Pediatrics,Branch_2
+D0042,Sarah Jimenez,Orthopedics,Branch_2
+D0043,Kristin Haney,Emergency,Branch_3
+D0044,Gina Henderson,Cardiology,Branch_1
+D0045,Jeffrey Ferguson,Oncology,Branch_3
+D0046,Thomas Allen,Pediatrics,Branch_1
+D0047,Nicole Riddle,Oncology,Branch_5
+D0048,Mary Griffin,Orthopedics,Branch_1
+D0049,Steven Williams,Cardiology,Branch_2
+D0050,Amanda Baker,General Medicine,Branch_1
+D0051,John Norris,Oncology,Branch_5
+D0052,April Ramos,Emergency,Branch_1
+D0053,Mr. Micheal Decker,Cardiology,Branch_4
+D0054,Eric Lindsey,Oncology,Branch_1
+D0055,Matthew Bradford,Emergency,Branch_5
+D0056,Sarah Smith,Pediatrics,Branch_4
+D0057,Joshua Cooper,Oncology,Branch_5
+D0058,Michael Sexton,Orthopedics,Branch_2
+D0059,Vanessa Williams,General Medicine,Branch_1
+D0060,Ryan Gibbs,Pediatrics,Branch_2
+D0061,Makayla Spencer,Oncology,Branch_3
+D0062,Sean Bennett,Cardiology,Branch_3
+D0063,Christine Best,Orthopedics,Branch_3
+D0064,Sarah Booth,Cardiology,Branch_3
+D0065,Sarah Kane MD,Oncology,Branch_2
+D0066,Matthew Sandoval,General Medicine,Branch_5
+D0067,Javier Leblanc,Orthopedics,Branch_1
+D0068,David Jackson,General Medicine,Branch_2
+D0069,Gregory Cannon DDS,Pediatrics,Branch_1
+D0070,Natalie Garner,Oncology,Branch_4
+D0071,Robert Boyer,Cardiology,Branch_2
+D0072,Austin Martin,Orthopedics,Branch_3
+D0073,Elizabeth Wilson,Cardiology,Branch_4
+D0074,Jasmine Jones,Oncology,Branch_1
+D0075,Barbara Campos,Emergency,Branch_3
+D0076,Matthew Mccormick,Cardiology,Branch_3
+D0077,Cynthia Williams,Oncology,Branch_4
+D0078,Amanda Hawkins,Oncology,Branch_5
+D0079,Brianna Schmidt,Oncology,Branch_2
+D0080,Jennifer Martin,Oncology,Branch_1
+D0081,Peter Moreno,Orthopedics,Branch_3
+D0082,Krystal Sawyer,General Medicine,Branch_4
+D0083,Kayla Olsen,Orthopedics,Branch_1
+D0084,Veronica Warner,General Medicine,Branch_4
+D0085,Caleb Brown,Emergency,Branch_2
+D0086,Jennifer Lambert,Pediatrics,Branch_4
+D0087,Stacey Mcdonald,Orthopedics,Branch_1
+D0088,Karen Kramer,Oncology,Branch_2
+D0089,Eric Hardy,General Medicine,Branch_1
+D0090,Jody Gonzalez,Pediatrics,Branch_2
+D0091,James Anderson,Emergency,Branch_2
+D0092,Joshua Lyons,Oncology,Branch_3
+D0093,Gary Olsen,General Medicine,Branch_2
+D0094,Brian Jackson,Emergency,Branch_1
+D0095,Christopher Williams,Pediatrics,Branch_4
+D0096,Julia Zimmerman,Oncology,Branch_2
+D0097,Cynthia Valencia,Cardiology,Branch_1
+D0098,Steve Kline,Pediatrics,Branch_4
+D0099,Linda Montgomery,Emergency,Branch_3
+D0100,Eric Villegas,General Medicine,Branch_4
+D0101,Alicia Bowman,Emergency,Branch_4
+D0102,Ryan Barry,Pediatrics,Branch_4
+D0103,Ross Frank,Emergency,Branch_2
+D0104,Kevin Dixon,Emergency,Branch_1
+D0105,Ashley Nash,General Medicine,Branch_5
+D0106,Timothy Gomez,Oncology,Branch_3
+D0107,John Figueroa,Cardiology,Branch_2
+D0108,Tyler Juarez,Emergency,Branch_4
+D0109,William Hebert,Orthopedics,Branch_1
+D0110,Kenneth Henderson,General Medicine,Branch_4
+D0111,Anna Davis,General Medicine,Branch_5
+D0112,Dylan Barton,Oncology,Branch_4
+D0113,Keith Andrews,General Medicine,Branch_3
+D0114,Erik Small,Orthopedics,Branch_3
+D0115,Kelly Huff,Orthopedics,Branch_3
+D0116,Tina Santiago,General Medicine,Branch_2
+D0117,Jessica Green,Emergency,Branch_2
+D0118,Amber Atkins,Orthopedics,Branch_4
+D0119,Robert Fitzgerald,Orthopedics,Branch_1
+D0120,Amanda Sweeney,Pediatrics,Branch_4
+D0121,Hailey Harris,Pediatrics,Branch_1
+D0122,George Carey,Pediatrics,Branch_3
+D0123,Brittany Gutierrez,Pediatrics,Branch_2
+D0124,Jason Rodriguez,Oncology,Branch_4
+D0125,Julie Stephens,Emergency,Branch_2
+D0126,Brandon Olsen,Oncology,Branch_5
+D0127,Angela Orr,Emergency,Branch_5
+D0128,Ashley Parks,Orthopedics,Branch_2
+D0129,Joshua Pope,Emergency,Branch_2
+D0130,Jordan Knight,Pediatrics,Branch_3
+D0131,Caitlin Villegas,Cardiology,Branch_2
+D0132,Patricia Ritter,Emergency,Branch_3
+D0133,Sarah Wagner MD,Cardiology,Branch_1
+D0134,Kimberly Kramer,Cardiology,Branch_3
+D0135,Andrea Gillespie,Orthopedics,Branch_4
+D0136,Mitchell Morales,General Medicine,Branch_1
+D0137,Margaret Jackson,Pediatrics,Branch_1
+D0138,Wayne Woodward,Orthopedics,Branch_4
+D0139,Jacob Chaney,Cardiology,Branch_5
+D0140,Mr. James Murray,Orthopedics,Branch_3
+D0141,Sheila Gross,General Medicine,Branch_3
+D0142,Katie Reeves,General Medicine,Branch_4
+D0143,Katherine Morales,Orthopedics,Branch_4
+D0144,Brent Barker,General Medicine,Branch_5
+D0145,Taylor Phillips,General Medicine,Branch_4
+D0146,Leah Dalton,Emergency,Branch_2
+D0147,Amber Franklin,General Medicine,Branch_3
+D0148,Luke Silva,Pediatrics,Branch_4
+D0149,Tyler Miller,Cardiology,Branch_1
+D0150,Danielle Powers,Emergency,Branch_4
+D0151,Megan Bishop,Cardiology,Branch_4
+D0152,Stephen Sullivan,Pediatrics,Branch_1
+D0153,Adrienne Berry,Oncology,Branch_5
+D0154,Emily Park,Pediatrics,Branch_3
+D0155,Regina Lopez,Cardiology,Branch_5
+D0156,Steven White,Emergency,Branch_2
+D0157,David Stanley,Orthopedics,Branch_5
+D0158,Richard Hernandez,Orthopedics,Branch_1
+D0159,Kari Young,Emergency,Branch_3
+D0160,Kaitlyn Ritter,Emergency,Branch_2
+D0161,Jacob King,Cardiology,Branch_5
+D0162,Cynthia Rivera,Emergency,Branch_4
+D0163,Monica Church,Orthopedics,Branch_1
+D0164,Nicholas Cardenas,General Medicine,Branch_4
+D0165,Alexis Murphy,Emergency,Branch_3
+D0166,Kristin Mack,Pediatrics,Branch_5
+D0167,Jordan Hughes,Pediatrics,Branch_2
+D0168,Debbie Valenzuela,Cardiology,Branch_1
+D0169,Bradley Combs,Pediatrics,Branch_1
+D0170,Regina Patterson,Orthopedics,Branch_3
+D0171,Anna Wong,Cardiology,Branch_1
+D0172,Megan Koch,Pediatrics,Branch_4
+D0173,Scott Lozano,Emergency,Branch_2
+D0174,Christopher Johnson,Pediatrics,Branch_3
+D0175,Meagan Reyes,Cardiology,Branch_1
+D0176,Michael Hall,Emergency,Branch_2
+D0177,Sandra Boyd,Orthopedics,Branch_5
+D0178,Bryan Hodges,Oncology,Branch_4
+D0179,Meredith Green,General Medicine,Branch_4
+D0180,Holly Bailey,Cardiology,Branch_5
+D0181,Kyle Williams,Oncology,Branch_3
+D0182,Amy Arellano,Cardiology,Branch_5
+D0183,Valerie Snow,Pediatrics,Branch_4
+D0184,Joshua Stewart,Cardiology,Branch_3
+D0185,Maria Thomas,Pediatrics,Branch_1
+D0186,George Bullock,Pediatrics,Branch_2
+D0187,Timothy Contreras,Oncology,Branch_2
+D0188,Brandi Davies,Orthopedics,Branch_3
+D0189,Julia Anderson,Pediatrics,Branch_1
+D0190,Mary Williams,Cardiology,Branch_4
+D0191,Paula Ryan,General Medicine,Branch_1
+D0192,Keith Robinson,Oncology,Branch_4
+D0193,Christopher Mendoza,General Medicine,Branch_4
+D0194,Gloria Klein,Emergency,Branch_5
+D0195,Zachary Baker,General Medicine,Branch_2
+D0196,John Avery,General Medicine,Branch_4
+D0197,Whitney Gibbs,Orthopedics,Branch_2
+D0198,Kathryn Black,Orthopedics,Branch_5
+D0199,Eric Long,Emergency,Branch_2
+D0200,Kevin Anderson,Orthopedics,Branch_1
